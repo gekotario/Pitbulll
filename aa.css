@@ -1,0 +1,54 @@
+.a1{
+    font-family:Georgia, 'Times New Roman', Times, serif;
+    background-color: black;
+    color: aliceblue;
+    border-color:aliceblue;
+    border-style:solid;
+    border-width: 10px;
+    border-top-style: double;
+    border-bottom-style:double;
+    text-align: center;
+}
+body{
+    background-color: black;
+}
+.link{
+    background-color: white;
+    color: black;
+    font-size: 16px;
+    transition: font-size 0.3s ease;
+}
+.link:hover{
+    font-size: 20px;
+    color: rgb(38, 0, 255);
+}
+
+.pit{
+    width: 300px;
+    background-color: rgb(0, 0, 0);
+    border-color:aliceblue;
+    border-style:solid;
+    border-radius: 40px;
+    border-width: 10px;
+    border-top-style: double;
+    border-bottom-style:double;
+}
+#puts{
+    text-align: center;
+}
+
+@keyframes Achata{
+    from {
+      transform:scaleY(1);
+    }
+    to {
+      transform: scaleY(0.8);
+    }
+  }
+
+  .pit {
+    animation-name: Achata;
+    animation-duration: 1.5s;
+    animation-iteration-count: infinite;
+    animation-direction: alternate;
+  }
